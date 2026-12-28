@@ -1,0 +1,23 @@
+[
+  {
+    "id": "cellar_1",
+    "depth": 1,
+    "terrain": [
+      "........",
+      "..^..#..",
+      "...@@...",
+      "...##...",
+      "..^.....",
+      "........"
+    ],
+    "spawns": [
+      { "archetype": "warden", "x": 1, "y": 1 },
+      { "archetype": "spearman", "x": 1, "y": 3 },
+      { "archetype": "archer", "x": 0, "y": 5 },
+      { "archetype": "raider", "x": 6, "y": 1 },
+      { "archetype": "raider", "x": 6, "y": 4 },
+      { "archetype": "brute", "x": 5, "y": 2 }
+    ],
+    "loot": ["2x Ash-Herb", "1x Reliquary Shard"]
+  }
+]

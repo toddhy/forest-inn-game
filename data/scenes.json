@@ -1,0 +1,38 @@
+{
+  "inn_hearth": {
+    "speaker": "Innkeeper Mara",
+    "text": "The cellar door is barred, but the stones hum beneath the hearth. What will you do before descending?",
+    "choices": [
+      {
+        "label": "Ask about the raiders",
+        "key": "1",
+        "effects": {
+          "factions": { "wayside": 1 }
+        },
+        "next_scene": "raider_rumor"
+      },
+      {
+        "label": "Take a bundle of Ash-Herb",
+        "key": "2",
+        "effects": {
+          "inventory": ["1x Ash-Herb"]
+        },
+        "next_scene": null
+      }
+    ]
+  },
+  "raider_rumor": {
+    "speaker": "Innkeeper Mara",
+    "text": "They came up from the lower crypts after the quake. Watch the ridge stones—they give clear footing for a heavy blow.",
+    "choices": [
+      {
+        "label": "Thank her and prepare to descend",
+        "key": "1",
+        "effects": {
+          "ruin_ap": 1
+        },
+        "next_scene": null
+      }
+    ]
+  }
+}

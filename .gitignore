@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+saves/*.json
+!saves/.gitkeep
+build-plan.md

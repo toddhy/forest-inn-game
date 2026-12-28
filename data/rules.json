@@ -1,0 +1,9 @@
+{
+  "move_ap": 1,
+  "action_ap": 2,
+  "ridge_bonus": 2,
+  "push_slam_dmg": 4,
+  "camp_rest_heal": 6,
+  "camp_rest_ap_cost": 1,
+  "descend_ap_cost": 1
+}

@@ -1,0 +1,26 @@
+{
+  "bruised_ribs": {
+    "name": "Bruised Ribs",
+    "description": "Painful breathing reduces stamina.",
+    "modifiers": {
+      "max_ap": -1
+    },
+    "duration_rooms": 2
+  },
+  "shaken_nerves": {
+    "name": "Shaken Nerves",
+    "description": "Hesitation softens strikes after a fall.",
+    "modifiers": {
+      "dmg": -1
+    },
+    "duration_rooms": 2
+  },
+  "deep_gouge": {
+    "name": "Deep Gouge",
+    "description": "A lasting wound lowers maximum vitality.",
+    "modifiers": {
+      "max_hp": -4
+    },
+    "duration_rooms": 0
+  }
+}

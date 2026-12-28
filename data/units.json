@@ -1,0 +1,52 @@
+{
+  "warden": {
+    "name": "Warden",
+    "glyph": "@",
+    "side": "ally",
+    "max_hp": 24,
+    "max_ap": 4,
+    "dmg": 7,
+    "range_max": 1,
+    "tags": ["melee", "frontline"]
+  },
+  "spearman": {
+    "name": "Spearman",
+    "glyph": "s",
+    "side": "ally",
+    "max_hp": 20,
+    "max_ap": 4,
+    "dmg": 6,
+    "range_max": 2,
+    "tags": ["reach", "melee"]
+  },
+  "archer": {
+    "name": "Archer",
+    "glyph": "a",
+    "side": "ally",
+    "max_hp": 16,
+    "max_ap": 4,
+    "dmg": 6,
+    "range_max": 4,
+    "tags": ["ranged"]
+  },
+  "raider": {
+    "name": "Raider",
+    "glyph": "r",
+    "side": "enemy",
+    "max_hp": 16,
+    "max_ap": 4,
+    "dmg": 5,
+    "range_max": 1,
+    "tags": ["melee", "skirmisher"]
+  },
+  "brute": {
+    "name": "Brute",
+    "glyph": "b",
+    "side": "enemy",
+    "max_hp": 26,
+    "max_ap": 3,
+    "dmg": 8,
+    "range_max": 1,
+    "tags": ["melee", "heavy"]
+  }
+}
